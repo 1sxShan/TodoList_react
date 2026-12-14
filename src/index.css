@@ -1,0 +1,80 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  background: #f7f8fa;
+  color: #12181f;
+}
+
+main {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+h1 { font-size: 1.6rem; }
+
+form {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: 1rem;
+}
+
+form input {
+  flex: 1;
+  padding: .5rem .7rem;
+  border: 1px solid #d6dee7;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  padding: .5rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: #2a9d8f;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem .7rem;
+  border: 1px solid #d6dee7;
+  border-radius: 6px;
+  margin-bottom: .4rem;
+  background: #fff;
+}
+
+li.fatto .titolo {
+  text-decoration: line-through;
+  color: #7a8899;
+}
+
+.titolo {
+  flex: 1;
+  cursor: pointer;
+}
+
+.elimina {
+  border: 0;
+  background: none;
+  color: #b4462f;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+#info {
+  color: #445366;
+  font-size: .95rem;
+}
